@@ -1,0 +1,188 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fc;
+  color: #333;
+}
+
+/* Navbar */
+
+.navbar {
+  background-color: #76dc27;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 25px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #b9dcff;
+}
+
+/* Home */
+
+.home-container {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.home-container h1 {
+  color: #316807;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.home-container p {
+  max-width: 600px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+  color: #555;
+}
+
+/* Buttons */
+
+button {
+  background-color: #e6e327;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #e348de;
+}
+
+/* Common pages */
+
+.page-container {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.page-container h1 {
+  color: #e90dc4;
+  margin-bottom: 25px;
+}
+
+.page-container p {
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* Forms */
+
+.form-container {
+  width: 90%;
+  max-width: 420px;
+  margin: 55px auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h1 {
+  text-align: center;
+  color: #23bcbf;
+  margin-bottom: 25px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: #47e0d8;
+}
+
+/* Messages */
+
+.message {
+  text-align: center;
+  margin-top: 18px;
+  color: #0829ae;
+}
+
+/* Contact */
+
+.contact-card {
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-card h3 {
+  color: #23b509;
+  margin: 15px 0 8px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 700px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .home-container h1 {
+    font-size: 27px;
+  }
+
+  .page-container {
+    padding: 20px;
+  }
+
+}
