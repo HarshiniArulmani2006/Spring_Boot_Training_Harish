@@ -23,6 +23,11 @@ No JPA, database, Lombok, React, or command-line UI is used.
 
 Open `http://localhost:8080` in your browser.
 
+## Build with Maven Wrapper
+The wrapper downloads and uses the project's pinned Maven version, so a separate Maven installation is not required. Java 21 is still required.
+
+On Windows, run `mvnw.cmd clean verify` from this folder. On macOS or Linux, run `./mvnw clean verify`.
+
 ## REST API
 | Method | URL | Purpose |
 |---|---|---|
